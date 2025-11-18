@@ -1,0 +1,11 @@
+node_modules/
+.env
+.DS_Store
+*.log
+coverage/
+data/
+dist/
+
+# Sensitive credential files
+client_id.json
+resources/drive-service-account.json
